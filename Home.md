@@ -20,8 +20,6 @@ here are the various types of food packing machine
 
 fig-automatic chocolate wrapping machine
 
- 
-
 
 
 
