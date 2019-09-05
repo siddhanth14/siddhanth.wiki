@@ -16,6 +16,9 @@ here are the various types of food packing machine
 * vacuum packaging machine
 * biscuit packing machine
 * bunding food packaging equipment. bagging machine. closing machines. capping machines. accumulation machinery.
+## ![image1](https://github.com/siddhanth14/siddhanth/blob/master/eephotos.jpg)
+
+fig-automatic chocolate wrapping machine
 
  
 
